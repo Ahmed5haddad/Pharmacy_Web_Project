@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-dark: #115e59;
+  --color-brand-light: #ccfbf1;
+  --color-ink: #16305e;
+  --color-surface: #f8fafc;
+  --color-success: #047857;
+  --color-warning: #92400e;
+  --color-warning-light: #fef3c7;
+  --color-danger: #b91c1c;
+}
+
+@layer components {
+  .field { @apply w-full rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm focus:outline-2 focus:outline-brand; }
+}

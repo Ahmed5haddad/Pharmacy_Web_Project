@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Chefaa",
+    "Projects": [
+      {
+        "Path": "backend\\PharmacyApi\\PharmacyApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "frontend\\frontend.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
